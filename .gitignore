@@ -1,0 +1,14 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
+.env.*
+!.env.example
+application-local.*
+*.log
+*.jfr
+*.hprof
+__pycache__/
