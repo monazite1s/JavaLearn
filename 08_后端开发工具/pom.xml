@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>08-development-tools</artifactId>
+  <name>08_后端开发工具</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_IDEA断点调试</module>
+    <module>01_Maven构建与打包</module>
+    <module>02_Git暂存区</module>
+    <module>03_Linux管道</module>
+    <module>04_Docker运行配置</module>
+  </modules>
+</project>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>06-jvm</artifactId>
+  <name>06_JVM与故障诊断</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_堆内存与引用</module>
+    <module>01_类加载与初始化</module>
+    <module>02_垃圾回收与弱引用</module>
+    <module>03_JVM诊断指标</module>
+  </modules>
+</project>

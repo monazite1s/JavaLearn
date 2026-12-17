@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>09-web-basics</artifactId>
+  <name>09_Web请求处理</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_HTTP请求与响应</module>
+    <module>01_Servlet与参数解析</module>
+    <module>02_浏览器状态选读</module>
+  </modules>
+</project>

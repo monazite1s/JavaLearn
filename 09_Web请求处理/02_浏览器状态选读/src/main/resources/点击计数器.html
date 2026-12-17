@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>点击计数器 · 前端基础</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 1rem; min-height: 100vh; min-height: 100svh;
+      display: grid; place-items: center;
+      background: #eef5ef; color: #163e37; font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main {
+      width: min(100%, 26rem); padding: clamp(1.25rem, 6vw, 2.5rem);
+      border: 1px solid #d2e3d8; border-radius: 1.5rem;
+      background: white; box-shadow: 0 1rem 3rem #163e3710;
+    }
+    small { color: #407168; font-weight: 600; letter-spacing: .08em; }
+    h1 { margin: .3rem 0 0; font-size: 1.55rem; }
+    output {
+      display: block; padding: 1.5rem 0 2rem; text-align: center;
+      font: 600 clamp(4rem, 20vw, 7rem)/1.1 system-ui; font-variant-numeric: tabular-nums;
+      overflow-wrap: anywhere;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+    button {
+      flex: 1 0 5rem; border: 0; padding: .85rem; border-radius: .8rem;
+      background: #e7f2ed; color: inherit; cursor: pointer; font: inherit; font-weight: 600;
+    }
+    #count { flex-grow: 3; background: #126653; color: white; }
+    button:hover { filter: brightness(.93); }
+    button:active { transform: translateY(1px); }
+    button:focus-visible { outline: 3px solid #aa4d09; outline-offset: 4px; }
+    p { margin: 1.4rem 0 0; color: #4a665f; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <small>09 / 02　前端基础</small>
+    <h1>点击计数器</h1>
+    <output id="total" for="count reset" aria-label="当前次数" aria-live="polite">0</output>
+    <div class="actions">
+      <button id="count" type="button">加 1</button>
+      <button id="reset" type="button">重置</button>
+    </div>
+    <p>可用 Tab 切换按钮，按空格或回车操作。刷新页面后，计数会归零。</p>
+  </main>
+  <script>
+    const total = document.querySelector('#total');
+    let clicks = 0;
+
+    function update(value) {
+      clicks = value;
+      total.value = String(clicks);
+    }
+
+    document.querySelector('#count').addEventListener('click', () => update(clicks + 1));
+    document.querySelector('#reset').addEventListener('click', () => update(0));
+  </script>
+</body>
+</html>

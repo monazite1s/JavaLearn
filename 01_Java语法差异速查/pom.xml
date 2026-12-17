@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>01-java-syntax</artifactId>
+  <name>01_Java语法差异速查</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_数值类型与转换</module>
+    <module>01_运算与相等判断</module>
+    <module>02_分支与循环选读</module>
+    <module>03_方法重载与传参</module>
+    <module>04_数组与复制</module>
+  </modules>
+</project>

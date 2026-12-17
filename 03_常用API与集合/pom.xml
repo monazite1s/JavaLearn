@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>03-core-api-and-collections</artifactId>
+  <name>03_常用API与集合</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_异常与错误传播</module>
+    <module>01_文本金额与日期</module>
+    <module>02_泛型与通配符</module>
+    <module>03_列表集合与映射</module>
+    <module>04_Lambda与Stream</module>
+    <module>05_线性结构与操作代价</module>
+    <module>06_哈希表与有序树</module>
+    <module>07_堆与图遍历</module>
+  </modules>
+</project>

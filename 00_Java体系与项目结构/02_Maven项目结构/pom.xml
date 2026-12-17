@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <!-- 01. 继承上层章节 POM。默认从 ../pom.xml 找父项目，再向上取得 Java 版本和插件配置。 -->
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>00-java-intro</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <!-- 02. 子项目自己的构件名，配合继承的 groupId 和 version 构成 Maven 坐标。 -->
+  <artifactId>c00-02-project-layout</artifactId>
+  <name>00.02_Maven项目结构</name>
+  <!-- 03. 这两个属性是本仓库为 exec 插件约定的，告诉它要启动哪个完整类名。 -->
+  <properties>
+    <exec.skip>false</exec.skip>
+    <lesson.main>learn.c00.s02.读取资源</lesson.main>
+  </properties>
+  <!-- 04. 父级管理版本，这里实际引入 JUnit。test 作用域让业务代码不依赖测试框架。 -->
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>

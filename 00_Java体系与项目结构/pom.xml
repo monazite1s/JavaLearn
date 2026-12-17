@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>learn</groupId>
+    <artifactId>java-learning</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>00-java-intro</artifactId>
+  <name>00_Java体系与项目结构</name>
+  <packaging>pom</packaging>
+  <modules>
+    <module>00_Java平台与开发环境</module>
+    <module>01_源码格式与编译运行</module>
+    <module>02_Maven项目结构</module>
+  </modules>
+</project>
